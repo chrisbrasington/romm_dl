@@ -1,0 +1,13 @@
+# Secrets and local configuration
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded PS2 games
+*.iso
+
+dev
